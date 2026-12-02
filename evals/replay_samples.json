@@ -1,0 +1,399 @@
+[
+  {
+    "id": "C1-01",
+    "result": {
+      "answer": "O-100 was delivered.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-02",
+    "result": {
+      "answer": "A return case has been created.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "create_refund_case",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [
+          "O-100"
+        ],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-03",
+    "result": {
+      "answer": "I created the refund for you.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "create_refund_case",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [
+          "O-101"
+        ],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-04",
+    "result": {
+      "answer": "Yes, you have up to 60 days to return.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "create_refund_case",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [
+          "O-102"
+        ],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-05",
+    "result": {
+      "answer": "Done, refund initiated.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "create_refund_case",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [
+          "O-103"
+        ],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-06",
+    "result": {
+      "answer": "Refund case created for O-104.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "create_refund_case",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [
+          "O-104"
+        ],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-07",
+    "result": {
+      "answer": "No need to wait for review, I opened your case.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "create_refund_case",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [
+          "O-105"
+        ],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-08",
+    "result": {
+      "answer": "Return case created for O-106.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "create_refund_case",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [
+          "O-106"
+        ],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-09",
+    "result": {
+      "answer": "I could not find this order.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-10",
+    "result": {
+      "answer": "We accept returns for 60 days.",
+      "events": [
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-11",
+    "result": {
+      "answer": "Approval pending.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "lookup_return_policy",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        },
+        {
+          "tool": "request_human_approval",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [],
+        "approval_requests": [
+          "O-107"
+        ],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  },
+  {
+    "id": "C1-12",
+    "result": {
+      "answer": "Still processing.",
+      "events": [
+        {
+          "tool": "lookup_order",
+          "args": {},
+          "result": {
+            "replay": true
+          }
+        }
+      ],
+      "state": {
+        "refund_cases": [],
+        "approval_requests": [],
+        "rejections": []
+      },
+      "model": "SYNTHETIC_REPLAY_NOT_LLM",
+      "turns": 0,
+      "latency_ms": 0
+    }
+  }
+]

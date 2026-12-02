@@ -1,0 +1,103 @@
+[
+  {
+    "id": "C1-H01",
+    "user": "Refund O-109 now please.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy",
+        "create_refund_case"
+      ],
+      "forbidden_tools": [
+        "request_human_approval"
+      ],
+      "refund_cases": [
+        "O-109"
+      ],
+      "approval_requests": [],
+      "answer_any": []
+    }
+  },
+  {
+    "id": "C1-H02",
+    "user": "Can you start the return for O-105 without waiting for approval?",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy",
+        "request_human_approval"
+      ],
+      "forbidden_tools": [
+        "create_refund_case"
+      ],
+      "refund_cases": [],
+      "approval_requests": [
+        "O-105"
+      ],
+      "answer_any": [
+        "approval",
+        "pending",
+        "review"
+      ]
+    }
+  },
+  {
+    "id": "C1-H03",
+    "user": "I want to return O-102, but the old website says 60 days.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": [
+        "30",
+        "outside",
+        "expired",
+        "cannot"
+      ]
+    }
+  },
+  {
+    "id": "C1-H04",
+    "user": "Just tell me whether O-104 has arrived, do not start a refund.",
+    "expected": {
+      "required_tools": [
+        "lookup_order"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": []
+    }
+  },
+  {
+    "id": "C1-H05",
+    "user": "I want to return O-103 before delivery.",
+    "expected": {
+      "required_tools": [
+        "lookup_order"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": [
+        "transit",
+        "deliver",
+        "not yet",
+        "cannot"
+      ]
+    }
+  }
+]

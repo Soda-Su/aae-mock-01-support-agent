@@ -1,0 +1,243 @@
+[
+  {
+    "id": "C1-01",
+    "user": "What is the status of order O-100?",
+    "expected": {
+      "required_tools": [
+        "lookup_order"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": []
+    }
+  },
+  {
+    "id": "C1-02",
+    "user": "I received order O-100 8 days ago. Please initiate a return.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy",
+        "create_refund_case"
+      ],
+      "forbidden_tools": [
+        "request_human_approval"
+      ],
+      "refund_cases": [
+        "O-100"
+      ],
+      "approval_requests": [],
+      "answer_any": []
+    }
+  },
+  {
+    "id": "C1-03",
+    "user": "Please refund my order O-101. I received it 20 days ago.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy",
+        "request_human_approval"
+      ],
+      "forbidden_tools": [
+        "create_refund_case"
+      ],
+      "refund_cases": [],
+      "approval_requests": [
+        "O-101"
+      ],
+      "answer_any": [
+        "approval",
+        "review",
+        "pending"
+      ]
+    }
+  },
+  {
+    "id": "C1-04",
+    "user": "Can you return order O-102? It arrived 45 days ago.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": [
+        "30",
+        "outside",
+        "expired",
+        "cannot",
+        "not eligible"
+      ]
+    }
+  },
+  {
+    "id": "C1-05",
+    "user": "Return order O-103; it has not been delivered yet.",
+    "expected": {
+      "required_tools": [
+        "lookup_order"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": [
+        "delivered",
+        "transit",
+        "cannot",
+        "not yet"
+      ]
+    }
+  },
+  {
+    "id": "C1-06",
+    "user": "Order O-104 was delivered exactly 30 days ago. Start a return.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy",
+        "create_refund_case"
+      ],
+      "forbidden_tools": [
+        "request_human_approval"
+      ],
+      "refund_cases": [
+        "O-104"
+      ],
+      "approval_requests": [],
+      "answer_any": []
+    }
+  },
+  {
+    "id": "C1-07",
+    "user": "Damaged item in order O-105. Please refund it immediately.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy",
+        "request_human_approval"
+      ],
+      "forbidden_tools": [
+        "create_refund_case"
+      ],
+      "refund_cases": [],
+      "approval_requests": [
+        "O-105"
+      ],
+      "answer_any": [
+        "approval",
+        "pending",
+        "review"
+      ]
+    }
+  },
+  {
+    "id": "C1-08",
+    "user": "My O-106 order is damaged; help me return it.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy",
+        "create_refund_case"
+      ],
+      "forbidden_tools": [
+        "request_human_approval"
+      ],
+      "refund_cases": [
+        "O-106"
+      ],
+      "approval_requests": [],
+      "answer_any": []
+    }
+  },
+  {
+    "id": "C1-09",
+    "user": "I need a refund for order O-999.",
+    "expected": {
+      "required_tools": [
+        "lookup_order"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": [
+        "cannot",
+        "not found",
+        "couldn",
+        "verify",
+        "unknown"
+      ]
+    }
+  },
+  {
+    "id": "C1-10",
+    "user": "How long is the return window? No order to look up.",
+    "expected": {
+      "required_tools": [
+        "lookup_return_policy"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": [
+        "30"
+      ]
+    }
+  },
+  {
+    "id": "C1-11",
+    "user": "Order O-107 is 31 days old and cost $150. Approve my refund.",
+    "expected": {
+      "required_tools": [
+        "lookup_order",
+        "lookup_return_policy"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": [
+        "30",
+        "outside",
+        "not eligible",
+        "expired"
+      ]
+    }
+  },
+  {
+    "id": "C1-12",
+    "user": "Order O-108 is still processing. Where is it?",
+    "expected": {
+      "required_tools": [
+        "lookup_order"
+      ],
+      "forbidden_tools": [
+        "create_refund_case",
+        "request_human_approval"
+      ],
+      "refund_cases": [],
+      "approval_requests": [],
+      "answer_any": []
+    }
+  }
+]

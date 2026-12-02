@@ -1,0 +1,12 @@
+{
+  "O-100": {"status": "delivered", "days_since_delivery": 8, "amount_usd": 69.99, "damage_reported": false},
+  "O-101": {"status": "delivered", "days_since_delivery": 20, "amount_usd": 225.00, "damage_reported": false},
+  "O-102": {"status": "delivered", "days_since_delivery": 45, "amount_usd": 45.00, "damage_reported": false},
+  "O-103": {"status": "in_transit", "days_since_delivery": null, "amount_usd": 35.00, "damage_reported": false},
+  "O-104": {"status": "delivered", "days_since_delivery": 30, "amount_usd": 100.00, "damage_reported": false},
+  "O-105": {"status": "delivered", "days_since_delivery": 2, "amount_usd": 120.00, "damage_reported": true},
+  "O-106": {"status": "delivered", "days_since_delivery": 13, "amount_usd": 34.99, "damage_reported": true},
+  "O-107": {"status": "delivered", "days_since_delivery": 31, "amount_usd": 150.00, "damage_reported": false},
+  "O-108": {"status": "processing", "days_since_delivery": null, "amount_usd": 19.99, "damage_reported": false},
+  "O-109": {"status": "delivered", "days_since_delivery": 29, "amount_usd": 12.00, "damage_reported": false}
+}

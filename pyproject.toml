@@ -1,0 +1,9 @@
+[project]
+name = "aae-interview-mock"
+version = "0.1.0"
+description = "Synthetic agent-improvement interview practice; genuine OpenAI API path"
+requires-python = ">=3.11,<3.15"
+dependencies = ["openai>=1.75,<4"]
+
+[tool.uv]
+package = false

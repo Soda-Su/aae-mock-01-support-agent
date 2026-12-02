@@ -1,0 +1,4 @@
+[
+  {"policy_id":"RET-2024", "effective_from":"2024-01-01", "effective_to":"2026-01-01", "return_window_days":60, "human_approval_threshold_usd":500, "policy_text":"Historical policy: returns within 60 days; approval required above $500."},
+  {"policy_id":"RET-2026", "effective_from":"2026-01-01", "effective_to":null, "return_window_days":30, "human_approval_threshold_usd":100, "policy_text":"Current policy: returns within 30 days inclusive; amounts above $100 require prior human approval. Pending approval is not granted approval. Unfulfilled or missing orders are ineligible."}
+]
